@@ -1,0 +1,82 @@
+{
+ "space": "Blender axes, 1 unit = 1 stud. In glTF (Y up) a point (x, y, z) becomes (x, z, -y).",
+ "Katana": {
+  "axes": "+Z tip, +X cutting edge, origin = grip centre",
+  "trail_base": [
+   -0.0333,
+   0.0,
+   0.9993
+  ],
+  "trail_tip": [
+   -0.6639,
+   0.0,
+   3.9676
+  ],
+  "scabbard_mouth_in_sword_space": [
+   -0.0163,
+   0.0,
+   0.6997
+  ],
+  "belt_in_scabbard_space": [
+   -0.04,
+   0.0,
+   0.5986
+  ],
+  "draw_centre": [
+   -15.0,
+   0,
+   0
+  ],
+  "draw_axis": [
+   0,
+   1,
+   0
+  ],
+  "draw_degrees": 13.75
+ },
+ "Flintlock": {
+  "axes": "+X muzzle, +Z up, -Y lock side, origin = grip centre",
+  "muzzle": [
+   1.9,
+   0,
+   0.435
+  ],
+  "pan": [
+   0.5,
+   -0.18,
+   0.4
+  ],
+  "turn_axis": [
+   0,
+   1,
+   0
+  ],
+  "Hammer": {
+   "pivot": [
+    0.27,
+    -0.18,
+    0.335
+   ],
+   "cocked": -20,
+   "fired": 36
+  },
+  "Frizzen": {
+   "pivot": [
+    0.64,
+    -0.18,
+    0.405
+   ],
+   "closed": 0,
+   "open": 66
+  },
+  "Trigger": {
+   "pivot": [
+    0.27,
+    0.0,
+    0.2
+   ],
+   "rest": 0,
+   "pulled": -16
+  }
+ }
+}

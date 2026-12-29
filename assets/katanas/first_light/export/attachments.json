@@ -1,0 +1,43 @@
+{
+ "space": "Blender: Z towards tip, X cutting edge, 1 unit = 1 stud. In glTF (Y up) a point (x, y, z) becomes (x, z, -y).",
+ "swords": {
+  "FirstLight": {
+   "grip": [
+    0,
+    0,
+    0
+   ],
+   "trail_base": [
+    -0.033,
+    0.0,
+    1.0593
+   ],
+   "trail_tip": [
+    -0.6303,
+    0.0,
+    4.1901
+   ],
+   "scabbard_mouth_in_sword_space": [
+    -0.017,
+    0.0,
+    0.7597
+   ],
+   "belt_in_scabbard_space": [
+    -0.0491,
+    0.0,
+    0.7383
+   ],
+   "draw_centre": [
+    -17.0,
+    0,
+    0
+   ],
+   "draw_axis": [
+    0,
+    1,
+    0
+   ],
+   "draw_degrees": 12.64
+  }
+ }
+}

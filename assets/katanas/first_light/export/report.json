@@ -1,0 +1,23 @@
+{
+ "FirstLight": {
+  "triangles": 1906,
+  "ink_triangles": 1902,
+  "open_edges": 0,
+  "size": [
+   0.925,
+   0.604,
+   4.938
+  ]
+ },
+ "FirstLight_Scabbard": {
+  "triangles": 4672,
+  "ink_triangles": 3470,
+  "open_edges": 0,
+  "size": [
+   0.864,
+   0.301,
+   3.619
+  ]
+ },
+ "draw_contacts": 0
+}

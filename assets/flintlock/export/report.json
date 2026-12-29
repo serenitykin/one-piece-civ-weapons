@@ -1,0 +1,47 @@
+{
+ "Flintlock": {
+  "triangles": 7008,
+  "ink": 6880,
+  "open_edges": 0,
+  "volume": 0.4395,
+  "size": [
+   2.577,
+   0.541,
+   1.482
+  ]
+ },
+ "Flintlock_Hammer": {
+  "triangles": 1464,
+  "ink": 1464,
+  "open_edges": 0,
+  "volume": 0.0084,
+  "size": [
+   0.571,
+   0.107,
+   0.66
+  ]
+ },
+ "Flintlock_Frizzen": {
+  "triangles": 880,
+  "ink": 880,
+  "open_edges": 0,
+  "volume": 0.005,
+  "size": [
+   0.397,
+   0.143,
+   0.397
+  ]
+ },
+ "Flintlock_Trigger": {
+  "triangles": 256,
+  "ink": 256,
+  "open_edges": 0,
+  "volume": 0.0005,
+  "size": [
+   0.104,
+   0.054,
+   0.269
+  ]
+ },
+ "fire_animation_clashes": []
+}

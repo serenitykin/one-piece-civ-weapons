@@ -1,0 +1,119 @@
+{
+ "space": "Blender: Z towards tip, X cutting edge, 1 unit = 1 stud. In glTF (Y up) a point (x, y, z) becomes (x, z, -y).",
+ "swords": {
+  "Gullwake": {
+   "grip": [
+    0,
+    0,
+    0
+   ],
+   "trail_base": [
+    -0.0333,
+    0.0,
+    0.9993
+   ],
+   "trail_tip": [
+    -0.6639,
+    0.0,
+    3.9676
+   ],
+   "scabbard_mouth_in_sword_space": [
+    -0.0163,
+    0.0,
+    0.6997
+   ],
+   "belt_in_scabbard_space": [
+    -0.0527,
+    0.0,
+    0.738
+   ],
+   "draw_centre": [
+    -15.0,
+    0,
+    0
+   ],
+   "draw_axis": [
+    0,
+    1,
+    0
+   ],
+   "draw_degrees": 13.75
+  },
+  "Sunsplinter": {
+   "grip": [
+    0,
+    0,
+    0
+   ],
+   "trail_base": [
+    -0.0333,
+    0.0,
+    0.9993
+   ],
+   "trail_tip": [
+    -0.6639,
+    0.0,
+    3.9676
+   ],
+   "scabbard_mouth_in_sword_space": [
+    -0.0163,
+    0.0,
+    0.6997
+   ],
+   "belt_in_scabbard_space": [
+    -0.0527,
+    0.0,
+    0.738
+   ],
+   "draw_centre": [
+    -15.0,
+    0,
+    0
+   ],
+   "draw_axis": [
+    0,
+    1,
+    0
+   ],
+   "draw_degrees": 13.75
+  },
+  "Kelpfang": {
+   "grip": [
+    0,
+    0,
+    0
+   ],
+   "trail_base": [
+    -0.0333,
+    0.0,
+    0.9993
+   ],
+   "trail_tip": [
+    -0.6639,
+    0.0,
+    3.9676
+   ],
+   "scabbard_mouth_in_sword_space": [
+    -0.0163,
+    0.0,
+    0.6997
+   ],
+   "belt_in_scabbard_space": [
+    -0.0527,
+    0.0,
+    0.738
+   ],
+   "draw_centre": [
+    -15.0,
+    0,
+    0
+   ],
+   "draw_axis": [
+    0,
+    1,
+    0
+   ],
+   "draw_degrees": 13.75
+  }
+ }
+}

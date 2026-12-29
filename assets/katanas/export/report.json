@@ -1,0 +1,65 @@
+{
+ "Gullwake": {
+  "triangles": 1318,
+  "ink_triangles": 1314,
+  "size": [
+   0.911,
+   0.402,
+   4.646
+  ],
+  "open_edges": 0,
+  "draw_contacts": 0
+ },
+ "Gullwake_Scabbard": {
+  "triangles": 2796,
+  "ink_triangles": 1706,
+  "size": [
+   0.878,
+   0.204,
+   3.471
+  ],
+  "open_edges": 0
+ },
+ "Sunsplinter": {
+  "triangles": 1238,
+  "ink_triangles": 1234,
+  "size": [
+   0.959,
+   0.533,
+   4.646
+  ],
+  "open_edges": 0,
+  "draw_contacts": 0
+ },
+ "Sunsplinter_Scabbard": {
+  "triangles": 2796,
+  "ink_triangles": 1706,
+  "size": [
+   0.878,
+   0.204,
+   3.471
+  ],
+  "open_edges": 0
+ },
+ "Kelpfang": {
+  "triangles": 1358,
+  "ink_triangles": 1354,
+  "size": [
+   0.813,
+   0.47,
+   4.646
+  ],
+  "open_edges": 0,
+  "draw_contacts": 0
+ },
+ "Kelpfang_Scabbard": {
+  "triangles": 2796,
+  "ink_triangles": 1706,
+  "size": [
+   0.878,
+   0.204,
+   3.471
+  ],
+  "open_edges": 0
+ }
+}

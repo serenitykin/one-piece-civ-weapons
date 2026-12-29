@@ -1,0 +1,13 @@
+{
+ "space": "Blender axes, 1 unit = 1 stud, +X tip, -Z cutting edge. In glTF (Y up) a point (x, y, z) becomes (x, z, -y).",
+ "grip": [
+  0,
+  0,
+  0
+ ],
+ "tip": [
+  2.0,
+  0,
+  -0.042
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "space": "Blender axes, 1 unit = 1 stud, +X tip, -Z cutting edge. In glTF (Y up) a point (x, y, z) becomes (x, z, -y).",
+ "grip": [
+  0,
+  0,
+  0
+ ],
+ "trail_base": [
+  0.7,
+  0,
+  -0.17
+ ],
+ "trail_tip": [
+  3.4512,
+  0,
+  0.7827
+ ],
+ "hand": "grip lies across the front of the fist, 0.17 beyond the end of the arm"
+}

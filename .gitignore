@@ -1,0 +1,15 @@
+# Roblox Studio files and backups
+*.rbxl
+*.rbxlx
+*.lock
+
+# Local settings and system files
+.env
+Thumbs.db
+desktop.ini
+
+# Generated
+__pycache__/
+*.blend1
+# rebuilt by assets/flintlock/source/build.sh
+assets/flintlock/Flintlock.blend

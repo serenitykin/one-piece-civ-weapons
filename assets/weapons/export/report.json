@@ -1,0 +1,68 @@
+{
+ "Katana": {
+  "triangles": 1398,
+  "ink": 1394,
+  "open_edges": 0,
+  "size": [
+   0.884,
+   0.41,
+   4.646
+  ]
+ },
+ "Katana_Scabbard": {
+  "triangles": 2796,
+  "ink": 1706,
+  "open_edges": 0,
+  "size": [
+   0.878,
+   0.204,
+   3.471
+  ]
+ },
+ "Flintlock": {
+  "triangles": 2084,
+  "ink": 2038,
+  "open_edges": 0,
+  "size": [
+   2.255,
+   0.359,
+   1.069
+  ]
+ },
+ "Flintlock_Hammer": {
+  "triangles": 904,
+  "ink": 904,
+  "open_edges": 0,
+  "size": [
+   0.306,
+   0.07,
+   0.37
+  ]
+ },
+ "Flintlock_Frizzen": {
+  "triangles": 492,
+  "ink": 492,
+  "open_edges": 0,
+  "size": [
+   0.225,
+   0.093,
+   0.28
+  ]
+ },
+ "Flintlock_Trigger": {
+  "triangles": 204,
+  "ink": 204,
+  "open_edges": 0,
+  "size": [
+   0.083,
+   0.048,
+   0.257
+  ]
+ },
+ "katana_draw_contacts": 0,
+ "hammer_hits_body": 0,
+ "hammer_hits_frizzen_cocked": 0,
+ "hammer_hits_frizzen_fired": 0,
+ "hammer_first_touches_frizzen_at": 27.6,
+ "fire_animation_clashes": []
+}

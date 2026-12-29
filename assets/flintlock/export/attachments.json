@@ -1,0 +1,50 @@
+{
+ "space": "Blender axes, 1 unit = 1 stud, +X muzzle, +Z up, -Y lock side. In glTF (Y up) a point (x, y, z) becomes (x, z, -y).",
+ "grip": [
+  -0.088,
+  0.0,
+  -0.0176
+ ],
+ "muzzle": [
+  2.0768,
+  0.0,
+  0.4752
+ ],
+ "pan": [
+  0.6952,
+  -0.2552,
+  0.44
+ ],
+ "turn_axis": [
+  0,
+  1,
+  0
+ ],
+ "Hammer": {
+  "pivot": [
+   0.2376,
+   -0.2508,
+   0.3608
+  ],
+  "cocked": -34,
+  "fired": 24
+ },
+ "Frizzen": {
+  "pivot": [
+   0.88,
+   -0.2508,
+   0.418
+  ],
+  "closed": 0,
+  "open": 62
+ },
+ "Trigger": {
+  "pivot": [
+   0.3168,
+   0.0,
+   0.1936
+  ],
+  "rest": 0,
+  "pulled": 16
+ }
+}
